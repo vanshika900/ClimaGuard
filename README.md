@@ -15,8 +15,6 @@ The primary goals of ClimaGuard are:
 ClimaGuard incorporates the following core features:
 <img width="1918" height="909" alt="image" src="https://github.com/user-attachments/assets/af026f75-9937-4a5c-9e4e-829102074f6a" />
 <img width="1919" height="914" alt="image" src="https://github.com/user-attachments/assets/4f20d5f3-90e1-477d-b2b1-1f0be097ba2e" />
-<img width="1919" height="917" alt="image" src="https://github.com/user-attachments/assets/950c6448-1452-4eb5-ac87-78ef6eb286d3" />
-<img width="1919" height="907" alt="image" src="https://github.com/user-attachments/assets/67e7ea8f-8108-46d0-b3a1-55f4f36591ae" />
 
 - Multi-Pollutant Monitoring: Tracks 8 critical pollutants — CO, NO, NO₂, SO₂, O₃, PM2.5, PM10, and NH₃ — using satellite and sensor fusion.
 - Time-Series Forecasting: LSTM models predict pollutant levels up to 4 days in advance with an 85% accuracy rate.
